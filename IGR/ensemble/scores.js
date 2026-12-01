@@ -204,6 +204,8 @@ const SCORES = [
       { at: '2:20', groups: 'A', stop: 'C10-S04-wave', fade: 30},
       { at: '2:24', groups: 'A', play: 'rain', fade: 15, ratio: 3},
       { at: '2:40', groups: 'A', stop: 'rain', fade: 20, ratio: 1, glide: 20},
+      { at: '2:49', groups: 'A', play: 'clock-ticking', fade: 0.5, level: 0.6, ratio: 4},
+      { at: '2:55', groups: 'D', stop: 'clock-ticking', fade: 1, ratio: 3, glide: 5},
       { at: '0:29', groups: 'B', play: 'C10-S02-Gong', ratio: 1, fade: 1},
       { at: '0:30', groups: 'B', stop: 'C10-S02-Gong', fade: 40},
       { at: '0:45', groups: 'B', play: 'C10-S03-Wind', ratio: 0.2, fade: 40, level: 0.6},
@@ -220,6 +222,7 @@ const SCORES = [
       { at: '2:00', groups: 'C', play: 'C10-S03-Wind', level: 1, ratio: 1, fade:50},
       { at: '2:00', groups: 'C', ratio: 3, glide: 50 },
       { at: '2:45', groups: 'C', ratio: 10, glide: 10 },
+      { at: '3:00', groups: 'C', stop: 'C10-S03-Wind', fade:15},
       { at: '0:30', groups: 'D', play: 'C10-S04-Pole', level: 0.4, ratio: 3, fade:10},
       { at: '0:30', groups: 'D', ratio: 0.5, glide: 30 },
       { at: '1:00', groups: 'D', stop: 'C10-S04-Pole', fade:15},
@@ -249,8 +252,10 @@ const SCORES = [
       { at: '1:45', groups: 'E', play: 'C10-S01-Brooding', level: 0.6, ratio: 0.5, fade: 30},
       { at: '2:00', groups: 'E', ratio: 5, glide: 30 },
       { at: '2:30', groups: 'E', level:0.8, fade: 30 },
+      { at: '3:00', groups: 'E', play: 'clock-ticking', fade: 0.5, level: 0.5, ratio: 3},
+      { at: '3:10', groups: 'E', stop: 'clock-ticking', fade: 20, ratio: 0.1, glide: 20},
 
-      { at: '2:50', groups: 'all', stop: 'all', fade: 0 },
+      { at: '3:30', groups: 'all', stop: 'all', fade: 0 },
     ],
   }, 
   

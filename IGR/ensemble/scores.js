@@ -254,8 +254,8 @@ const SCORES = [
       { at: '2:30', groups: 'E', level:0.9, fade: 30 },
       { at: '2:50', groups: 'E', stop: 'C10-S01-Brooding', fade: 30},
       { at: '3:00', groups: 'E', play: 'clock-ticking', fade: 0.5, level: 0.5, ratio: 3},
-      { at: '3:10', groups: 'E', level: 0, fade: 20, ratio: 0.5, glide: 20},
-      { at: '3:10', groups: 'E', stop: 'clock-ticking'},
+      { at: '3:10', groups: 'E', ratio: 0.1, glide: 20},
+      { at: '3:10', groups: 'E', stop: 'clock-ticking', fade: 20},
 
       { at: '3:30', groups: 'all', stop: 'all', fade: 0 },
     ],
